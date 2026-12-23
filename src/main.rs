@@ -411,7 +411,7 @@ fn main() -> eframe::Result<()> {
         ..Default::default()
     };
     eframe::run_native(
-        "Vinyl label maker",
+        "Vinyl Coaster Label Generator",
         options,
         Box::new(|_cc| Ok(Box::new(App::default()))),
     )

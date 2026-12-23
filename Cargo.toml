@@ -1,5 +1,5 @@
 [package]
-name = "vinyl-labels"
+name = "vinyl-coaster-label-generator"
 version = "0.1.0"
 edition = "2021"
 
