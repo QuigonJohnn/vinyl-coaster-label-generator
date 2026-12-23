@@ -1,0 +1,16 @@
+[package]
+name = "vinyl-labels"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+# avif-native decodes AVIF via the system dav1d library (pacman -S dav1d pkgconf).
+# If that is a hassle, remove it and convert covers to PNG/JPEG first.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "avif-native"] }
+png = "0.17"
+flate2 = "1"
+rfd = "0.15"
+
+[profile.dev]
+opt-level = 2   # Lanczos resizing is slow in debug builds
